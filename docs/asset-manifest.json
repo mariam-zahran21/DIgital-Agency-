@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/DIgital-Agency-/static/css/main.d7678d4d.css",
+    "main.js": "/DIgital-Agency-/static/js/main.7c638fb9.js",
+    "index.html": "/DIgital-Agency-/index.html",
+    "main.d7678d4d.css.map": "/DIgital-Agency-/static/css/main.d7678d4d.css.map",
+    "main.7c638fb9.js.map": "/DIgital-Agency-/static/js/main.7c638fb9.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d7678d4d.css",
+    "static/js/main.7c638fb9.js"
+  ]
+}
