@@ -36,7 +36,7 @@ function Header({ theme, onToggleTheme }) {
         <div className="flex h-20 items-center justify-between animate-[fadeInDown_0.5s_ease-out]">
           <a href="#home" className="flex items-center gap-3" aria-label="CodeHer home">
             <img
-              src="/logo.png"
+              src={`${process.env.PUBLIC_URL}/logo.png`}
               alt="CodeHer logo"
               className="h-10 w-auto max-w-[220px] object-contain sm:h-12"
             />

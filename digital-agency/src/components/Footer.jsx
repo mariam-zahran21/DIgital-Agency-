@@ -62,7 +62,7 @@ function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_0.8fr_1.2fr]">
           <div>
             <a href="#home" className="flex items-center gap-3" aria-label="CodeHer home">
-              <img src="/logo.png" alt="CodeHer logo" className="h-10 w-auto object-contain sm:h-12" />
+              <img src={`${process.env.PUBLIC_URL}/logo.png`} alt="CodeHer logo" className="h-10 w-auto object-contain sm:h-12" />
             </a>
             <p className="mt-5 max-w-sm text-sm leading-7 text-[#212121]/70 dark:text-[#f5efe9]/75">
               Empowering women in tech and entrepreneurship through community, mentorship, and opportunity.

@@ -5,7 +5,7 @@ const teamMembers = [
   {
     name: 'Aisha Rahman',
     role: 'Founder & CEO',
-    image: '/images/girl1.jpg',
+    image: `${process.env.PUBLIC_URL}/images/girl1.jpg`,
     bio: 'A product-minded technologist creating spaces where women can learn, lead, and build with confidence.',
     socialLinks: {
       linkedin: '#',
@@ -16,7 +16,7 @@ const teamMembers = [
   {
     name: 'Maya Hassan',
     role: 'Community Director',
-    image: '/images/girl2.jpg',
+    image: `${process.env.PUBLIC_URL}/images/girl2.jpg`,
     bio: 'Bringing people together through mentorship, events, and peer support for growth across tech careers.',
     socialLinks: {
       linkedin: '#',
@@ -27,7 +27,7 @@ const teamMembers = [
   {
     name: 'Nora Ibrahim',
     role: 'Lead Software Engineer',
-    image: '/images/girl3.jpg',
+    image: `${process.env.PUBLIC_URL}/images/girl3.jpg`,
     bio: 'Designing scalable digital experiences and helping women transform ideas into impactful products.',
     socialLinks: {
       linkedin: '#',

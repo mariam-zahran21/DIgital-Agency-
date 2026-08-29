@@ -57,7 +57,7 @@ function Hero() {
               <div className="absolute inset-6 rounded-full border border-[#ffc3a3]/70 dark:border-[#ffc3a3]/40" />
 
               <img
-                src="/images/girl.png"
+                src={`${process.env.PUBLIC_URL}/images/girl.png`}
                 alt="CodeHer member portrait"
                 className="h-full w-full rounded-full object-cover shadow-[0_22px_60px_rgba(249,126,185,0.28)] ring-8 ring-white/80 dark:ring-[#0f172a]/80"
               />
